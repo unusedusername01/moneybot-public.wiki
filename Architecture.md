@@ -1,5 +1,3 @@
-# MoneyBot Architecture Deep Dive
-
 MoneyBot orchestrates ingestion, orchestration, and presentation layers around a FastAPI backend plus a fast-feedback analysis loop. This document offers a systems-level view that complements inline docstrings and the configuration presets.
 
 ## System Overview
