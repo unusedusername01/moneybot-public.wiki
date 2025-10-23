@@ -119,10 +119,10 @@ When adding new configuration keys:
 
 ## Related Documents
 
-- [Architecture Deep Dive](architecture.md)
-- [Backend API Reference](backend_api_reference.md)
-- [Testing & Coverage](testing_and_coverage.md)
-- [Deployment Guide](deployment_guide.md)
-- [Webapp Guide](webapp_guide.md)
+- [Architecture](https://github.com/unusedusername01/moneybot-public/wiki/Architecture)
+- [Backend API Reference](https://github.com/unusedusername01/moneybot-public/wiki/Backend-API-Reference)
+- [Testing and Coverage](https://github.com/unusedusername01/moneybot-public/wiki/Testing-and-Coverage)
+- [Deployment Guide](https://github.com/unusedusername01/moneybot-public/wiki/Deployment-Guide)
+- [Webapp Walkthrough](https://github.com/unusedusername01/moneybot-public/wiki/Webapp-Walkthrough)
 
 Keep this guide updated with new tooling, workflow tweaks, or onboarding gotchas.
