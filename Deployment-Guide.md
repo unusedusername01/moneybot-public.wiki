@@ -116,9 +116,7 @@ nssm start moneybot
 
 ## Related Documentation
 
-- [Testing & Coverage](testing_and_coverage.md)
-- [Architecture Deep Dive](architecture.md)
-- [Developer Guide](developer_guide.md)
-- [Backend API Reference](backend_api_reference.md)
-
-Keep this guide synchronized with workflow updates and infrastructure changes. Document any self-hosted runner prerequisites so new operators can reproduce the environment.
+- [Testing and Coverage](https://github.com/unusedusername01/moneybot-public/wiki/Testing-and-Coverage)
+- [Architecture](https://github.com/unusedusername01/moneybot-public/wiki/Architecture)
+- [Developer Guide](https://github.com/unusedusername01/moneybot-public/wiki/Developer-Guide)
+- [Backend API Reference](https://github.com/unusedusername01/moneybot-public/wiki/Backend-API-Reference)
