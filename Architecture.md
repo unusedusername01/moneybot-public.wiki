@@ -98,10 +98,8 @@ Configuration is merged via `src/config/loader.py`, giving precedence to CLI > p
 
 ## Related Documentation
 
-- [Backend API Reference](backend_api_reference.md)
-- [Developer Guide](developer_guide.md)
-- [Testing and Coverage](testing_and_coverage.md)
-- [Deployment Guide](deployment_guide.md)
-- [Webapp Guide](webapp_guide.md)
-
-Keep this document updated whenever module boundaries or workflow nodes change. Long-form explanations here help new contributors understand why MoneyBot behaves the way it does, not just how to run it.
+- [Backend API Reference](https://github.com/unusedusername01/moneybot-public/wiki/Backend-API-Reference)
+- [Developer Guide](https://github.com/unusedusername01/moneybot-public/wiki/Developer-Guide)
+- [Testing and Coverage](https://github.com/unusedusername01/moneybot-public/wiki/Testing-and-Coverage)
+- [Deployment Guide](https://github.com/unusedusername01/moneybot-public/wiki/Deployment-Guide)
+- [Webapp Walkthrough](https://github.com/unusedusername01/moneybot-public/wiki/Webapp-Walkthrough)
