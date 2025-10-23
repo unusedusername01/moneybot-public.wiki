@@ -101,8 +101,6 @@ coverage html  # optional, requires coverage.py installed
 
 ## Related Docs
 
-- [CI Workflow](../.github/workflows/ci.yml)
-- [Deployment Guide](deployment_guide.md)
-- [Architecture Deep Dive](architecture.md)
-
-Keep this guide updated as the suite evolves.
+- [CI Workflow](../blob/main/.github/workflows/ci.yml)
+- [Deployment Guide](https://github.com/unusedusername01/moneybot-public/wiki/Deployment-Guide)
+- [Architecture](https://github.com/unusedusername01/moneybot-public/wiki/Architecture)
