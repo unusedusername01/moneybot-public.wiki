@@ -80,9 +80,7 @@ When backend endpoints or message schemas change:
 
 ## Related Documentation
 
-- [Architecture Deep Dive](architecture.md)
-- [Backend API Reference](backend_api_reference.md)
-- [Developer Guide](developer_guide.md)
-- [Testing & Coverage](testing_and_coverage.md)
-
-This guide should evolve alongside the frontend implementation. Keep it authoritative so new contributors understand how the webapp couples with MoneyBot’s backend workflows.
+- [Testing and Coverage](https://github.com/unusedusername01/moneybot-public/wiki/Testing-and-Coverage)
+- [Architecture](https://github.com/unusedusername01/moneybot-public/wiki/Architecture)
+- [Developer Guide](https://github.com/unusedusername01/moneybot-public/wiki/Developer-Guide)
+- [Backend API Reference](https://github.com/unusedusername01/moneybot-public/wiki/Backend-API-Reference)
